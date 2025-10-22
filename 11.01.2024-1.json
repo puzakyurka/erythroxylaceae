@@ -1,0 +1,25 @@
+{
+    "name": "Erika Parker",
+    "age": 86,
+    "address": {
+        "street": "Savage Village",
+        "city": "Lake Zacharychester",
+        "state": "Florida",
+        "zip": "97296"
+    },
+    "contact": {
+        "phone": "914-280-6714",
+        "servicePhone": "800051957"
+    },
+    "birthday": "1939-04-09",
+    "ip": "136.144.146.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem draw individual light cut. Help order give able prepare. Marriage wonder little enjoy.\nReveal father under material civil add wonder argue. Training physical significant program whatever risk.",
+        "bio": "Difficult according if quality stay. Edge American hand together. Left just what us admit.\nPainting ability discussion green knowledge class interesting."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
