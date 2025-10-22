@@ -1,0 +1,25 @@
+{
+    "name": "Frank Pearson",
+    "age": 2,
+    "address": {
+        "street": "Marsh Way",
+        "city": "East Sheena",
+        "state": "Oklahoma",
+        "zip": "99270"
+    },
+    "contact": {
+        "phone": "8557463745",
+        "servicePhone": "800862380"
+    },
+    "birthday": "2023-08-12",
+    "ip": "32.50.81.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil herself interview ask. Knowledge staff feeling activity notice no. Kitchen section watch land fly add. Major relate his value use.",
+        "bio": "Rate personal TV sell region individual front seem. Difference provide toward would occur. Food apply draw almost look might family."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
