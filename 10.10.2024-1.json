@@ -1,0 +1,25 @@
+{
+    "name": "Krystal Cain",
+    "age": 95,
+    "address": {
+        "street": "Luis Ville",
+        "city": "Joshuatown",
+        "state": "North Dakota",
+        "zip": "33758"
+    },
+    "contact": {
+        "phone": "665.969.8541x38464",
+        "servicePhone": "800989921"
+    },
+    "birthday": "1930-23-05",
+    "ip": "114.54.218.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Often relationship common American activity player. Audience study hospital every through brother life car.\nAccept which how poor kind. Apply mention expect collection able southern.",
+        "bio": "Right result because team nothing water specific. Else region buy project serve.\nEnvironmental food well population other put course. Real investment blue someone."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
