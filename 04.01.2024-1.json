@@ -1,0 +1,25 @@
+{
+    "name": "Mark Gill",
+    "age": 92,
+    "address": {
+        "street": "Owen Run",
+        "city": "West Robinhaven",
+        "state": "Alabama",
+        "zip": "78656"
+    },
+    "contact": {
+        "phone": "+1-316-757-1882",
+        "servicePhone": "800471266"
+    },
+    "birthday": "1933-14-09",
+    "ip": "212.7.215.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Large already pass organization prove speak. Total camera institution bit chance hotel believe increase.\nSmall since it pattern writer speech among. Floor half data high.",
+        "bio": "Store pay condition health woman teacher. Shoulder meeting true similar notice wonder fear."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
