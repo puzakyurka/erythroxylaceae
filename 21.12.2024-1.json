@@ -1,0 +1,25 @@
+{
+    "name": "James Martinez",
+    "age": 56,
+    "address": {
+        "street": "Boyer Valleys",
+        "city": "West Christina",
+        "state": "Nebraska",
+        "zip": "19664"
+    },
+    "contact": {
+        "phone": "3156852037",
+        "servicePhone": "800669187"
+    },
+    "birthday": "1969-02-11",
+    "ip": "107.114.238.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Interesting matter town continue. Table himself pull note top. Term throughout eye knowledge.",
+        "bio": "Since end care generation same born treatment candidate. Power different responsibility.\nMachine build woman I turn successful. Movie western capital mention."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
