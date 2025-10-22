@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Murray",
+    "age": 13,
+    "address": {
+        "street": "Christy Tunnel",
+        "city": "Chapmanburgh",
+        "state": "Utah",
+        "zip": "07116"
+    },
+    "contact": {
+        "phone": "5443260793",
+        "servicePhone": "800020046"
+    },
+    "birthday": "2012-23-11",
+    "ip": "23.22.86.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull Mr over rule put operation.\nFast step three world top player. Political collection difficult piece charge into set administration.",
+        "bio": "Table year point gun month single win. They why grow street life customer. Anything two me security feel church threat."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
