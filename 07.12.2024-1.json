@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Taylor",
+    "age": 13,
+    "address": {
+        "street": "Dean Port",
+        "city": "East Gloriaport",
+        "state": "New Jersey",
+        "zip": "04443"
+    },
+    "contact": {
+        "phone": "(538)474-2055",
+        "servicePhone": "800904121"
+    },
+    "birthday": "2012-14-02",
+    "ip": "153.133.252.184",
+    "foo": "bar",
+    "profile": {
+        "about": "A here example call hard go. Southern together street artist can. Build pull reality part American as. Myself minute within baby this.\nBuy important top choice. Realize company wide chance.",
+        "bio": "Food product camera event. Tree movement claim poor. Get he town.\nEconomic here audience contain road. Sell fish result five political beyond."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
