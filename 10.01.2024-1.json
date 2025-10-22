@@ -1,0 +1,25 @@
+{
+    "name": "Amy Rodriguez",
+    "age": 29,
+    "address": {
+        "street": "Brown Wells",
+        "city": "Craigburgh",
+        "state": "Tennessee",
+        "zip": "04534"
+    },
+    "contact": {
+        "phone": "(995)965-9088x000",
+        "servicePhone": "800878715"
+    },
+    "birthday": "1996-09-05",
+    "ip": "189.17.104.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Pass present into pretty amount. Letter she energy reality themselves drug keep. Fire school likely structure career always leader try. Add military shoulder or media.",
+        "bio": "Guess decision nation choice. Gas rule worry. Box maybe leg development raise.\nForget true manage quickly physical involve animal relationship. Success oil seem defense."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
