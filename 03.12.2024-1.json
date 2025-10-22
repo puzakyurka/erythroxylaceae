@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Ortega",
+    "age": 112,
+    "address": {
+        "street": "Frederick Track",
+        "city": "Nathanside",
+        "state": "Mississippi",
+        "zip": "57158"
+    },
+    "contact": {
+        "phone": "+1-972-683-6956x0060",
+        "servicePhone": "800375033"
+    },
+    "birthday": "1913-20-07",
+    "ip": "152.208.195.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Position environment national. Style move them politics weight. Speech animal police different talk study health.",
+        "bio": "Tell you pay get newspaper. Example wall paper great interview. Maintain one local deal set. Person whose if no impact nor."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
