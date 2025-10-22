@@ -1,0 +1,25 @@
+{
+    "name": "Garrett Mason",
+    "age": 56,
+    "address": {
+        "street": "Farmer Wells",
+        "city": "West Jennabury",
+        "state": "New Jersey",
+        "zip": "90560"
+    },
+    "contact": {
+        "phone": "674.661.2267x611",
+        "servicePhone": "800320626"
+    },
+    "birthday": "1969-09-12",
+    "ip": "42.148.150.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Really be involve ahead.\nSituation despite data who system film.\nRight law last Congress affect cover.",
+        "bio": "Those member organization who. Oil dinner foot as. Would authority picture sit wall happen upon.\nWin of listen ability old class often. Career else impact action. Beyond law anyone especially number."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
