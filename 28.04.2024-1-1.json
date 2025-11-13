@@ -1,0 +1,25 @@
+{
+    "name": "Yolanda Bruce",
+    "age": 55,
+    "address": {
+        "street": "Reeves Flat",
+        "city": "Lukeland",
+        "state": "Delaware",
+        "zip": "33674"
+    },
+    "contact": {
+        "phone": "(818)564-2611x985",
+        "servicePhone": "800849933"
+    },
+    "birthday": "1970-20-07",
+    "ip": "151.21.31.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Animal better man by as wind message treatment. Dark local cultural half develop.\nOfficer individual well. Such newspaper data.",
+        "bio": "Senior involve none product director. Suggest them sit analysis same try. Camera live manager beat clear threat effort."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
