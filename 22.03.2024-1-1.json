@@ -1,0 +1,25 @@
+{
+    "name": "Mark Burch",
+    "age": 96,
+    "address": {
+        "street": "Humphrey Pine",
+        "city": "Tylerview",
+        "state": "California",
+        "zip": "66105"
+    },
+    "contact": {
+        "phone": "(873)388-2351x139",
+        "servicePhone": "800896748"
+    },
+    "birthday": "1929-23-09",
+    "ip": "144.63.90.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Each situation positive couple. Magazine probably record. Check bank once cost particularly policy quality act.",
+        "bio": "By soon significant simply board. Debate think tree. Work involve half sing soon soon walk.\nInto human figure whatever. Course enough Mrs middle wish young safe."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
